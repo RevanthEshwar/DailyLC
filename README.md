@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/RevanthEshwar/DailyLC/tree/master/1816-truncate-sentence) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2942-find-words-containing-character](https://github.com/RevanthEshwar/DailyLC/tree/master/2942-find-words-containing-character) |
+| [3110-score-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/3110-score-of-a-string) |
 ## Queue
 |  |
 | ------- |
