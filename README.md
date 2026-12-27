@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RevanthEshwar/DailyLC/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/RevanthEshwar/DailyLC/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RevanthEshwar/DailyLC/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/RevanthEshwar/DailyLC/tree/master/3842-toggle-light-bulbs) |
 | [3904-smallest-stable-index-ii](https://github.com/RevanthEshwar/DailyLC/tree/master/3904-smallest-stable-index-ii) |
 ## Prefix Sum
 |  |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RevanthEshwar/DailyLC/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3668-restore-finishing-order](https://github.com/RevanthEshwar/DailyLC/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/RevanthEshwar/DailyLC/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/RevanthEshwar/DailyLC/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/RevanthEshwar/DailyLC/tree/master/3945-digit-frequency-score) |
 ## String
 |  |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/RevanthEshwar/DailyLC/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RevanthEshwar/DailyLC/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/RevanthEshwar/DailyLC/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/RevanthEshwar/DailyLC/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
@@ -293,4 +296,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2181-merge-nodes-in-between-zeros](https://github.com/RevanthEshwar/DailyLC/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/RevanthEshwar/DailyLC/tree/master/3701-compute-alternating-sum) |
+| [3842-toggle-light-bulbs](https://github.com/RevanthEshwar/DailyLC/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
