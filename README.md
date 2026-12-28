@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/RevanthEshwar/DailyLC/tree/master/0066-plus-one) |
+| [0319-bulb-switcher](https://github.com/RevanthEshwar/DailyLC/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/RevanthEshwar/DailyLC/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/RevanthEshwar/DailyLC/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/RevanthEshwar/DailyLC/tree/master/0441-arranging-coins) |
@@ -297,4 +298,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/RevanthEshwar/DailyLC/tree/master/3701-compute-alternating-sum) |
 | [3842-toggle-light-bulbs](https://github.com/RevanthEshwar/DailyLC/tree/master/3842-toggle-light-bulbs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/RevanthEshwar/DailyLC/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
