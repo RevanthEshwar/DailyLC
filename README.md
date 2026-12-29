@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/RevanthEshwar/DailyLC/tree/master/0075-sort-colors) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/RevanthEshwar/DailyLC/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RevanthEshwar/DailyLC/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0204-count-primes](https://github.com/RevanthEshwar/DailyLC/tree/master/0204-count-primes) |
 | [0219-contains-duplicate-ii](https://github.com/RevanthEshwar/DailyLC/tree/master/0219-contains-duplicate-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RevanthEshwar/DailyLC/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/RevanthEshwar/DailyLC/tree/master/0260-single-number-iii) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/RevanthEshwar/DailyLC/tree/master/0066-plus-one) |
+| [0204-count-primes](https://github.com/RevanthEshwar/DailyLC/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/RevanthEshwar/DailyLC/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/RevanthEshwar/DailyLC/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/RevanthEshwar/DailyLC/tree/master/0412-fizz-buzz) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/RevanthEshwar/DailyLC/tree/master/0204-count-primes) |
 | [1534-count-good-triplets](https://github.com/RevanthEshwar/DailyLC/tree/master/1534-count-good-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/RevanthEshwar/DailyLC/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Matrix
@@ -308,4 +311,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/RevanthEshwar/DailyLC/tree/master/0319-bulb-switcher) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RevanthEshwar/DailyLC/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RevanthEshwar/DailyLC/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RevanthEshwar/DailyLC/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RevanthEshwar/DailyLC/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
