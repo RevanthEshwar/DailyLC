@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3895-count-digit-appearances](https://github.com/RevanthEshwar/DailyLC/tree/master/3895-count-digit-appearances) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/RevanthEshwar/DailyLC/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3904-smallest-stable-index-ii](https://github.com/RevanthEshwar/DailyLC/tree/master/3904-smallest-stable-index-ii) |
+| [3978-unique-middle-element](https://github.com/RevanthEshwar/DailyLC/tree/master/3978-unique-middle-element) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/RevanthEshwar/DailyLC/tree/master/1512-number-of-good-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/RevanthEshwar/DailyLC/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2347-best-poker-hand](https://github.com/RevanthEshwar/DailyLC/tree/master/2347-best-poker-hand) |
+| [3978-unique-middle-element](https://github.com/RevanthEshwar/DailyLC/tree/master/3978-unique-middle-element) |
 ## Bit Manipulation
 |  |
 | ------- |
