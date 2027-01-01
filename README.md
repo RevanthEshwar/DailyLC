@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/RevanthEshwar/DailyLC/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RevanthEshwar/DailyLC/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RevanthEshwar/DailyLC/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/RevanthEshwar/DailyLC/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/RevanthEshwar/DailyLC/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/RevanthEshwar/DailyLC/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/RevanthEshwar/DailyLC/tree/master/0704-binary-search) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/RevanthEshwar/DailyLC/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/RevanthEshwar/DailyLC/tree/master/0374-guess-number-higher-or-lower) |
 ## Greedy
 |  |
