@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/RevanthEshwar/DailyLC/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3668-restore-finishing-order](https://github.com/RevanthEshwar/DailyLC/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/RevanthEshwar/DailyLC/tree/master/3731-find-missing-elements) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/RevanthEshwar/DailyLC/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3842-toggle-light-bulbs](https://github.com/RevanthEshwar/DailyLC/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/RevanthEshwar/DailyLC/tree/master/3945-digit-frequency-score) |
 ## String
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2942-find-words-containing-character](https://github.com/RevanthEshwar/DailyLC/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/3498-reverse-degree-of-a-string) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/RevanthEshwar/DailyLC/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Queue
 |  |
 | ------- |
