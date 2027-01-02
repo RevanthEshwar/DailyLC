@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2942-find-words-containing-character](https://github.com/RevanthEshwar/DailyLC/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/3110-score-of-a-string) |
+| [3498-reverse-degree-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/3498-reverse-degree-of-a-string) |
 ## Queue
 |  |
 | ------- |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/RevanthEshwar/DailyLC/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/RevanthEshwar/DailyLC/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3498-reverse-degree-of-a-string](https://github.com/RevanthEshwar/DailyLC/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/RevanthEshwar/DailyLC/tree/master/3701-compute-alternating-sum) |
 | [3842-toggle-light-bulbs](https://github.com/RevanthEshwar/DailyLC/tree/master/3842-toggle-light-bulbs) |
 ## Brainteaser
